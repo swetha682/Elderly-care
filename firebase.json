@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "eldercaremonitor-a3ed8",
+          "appId": "1:142724765693:android:9a8d6633fb35906bcceb94",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "eldercaremonitor-a3ed8",
+          "configurations": {
+            "android": "1:142724765693:android:9a8d6633fb35906bcceb94",
+            "ios": "1:142724765693:ios:3cb0552228462396cceb94",
+            "macos": "1:142724765693:ios:3cb0552228462396cceb94",
+            "web": "1:142724765693:web:e4e3f0fbf9db224acceb94",
+            "windows": "1:142724765693:web:f2ab5c861b2b5abfcceb94"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
